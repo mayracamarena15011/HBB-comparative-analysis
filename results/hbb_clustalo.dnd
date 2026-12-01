@@ -1,0 +1,16 @@
+(
+(
+Mouse_HBB:0.14614,
+(
+Horse_HBB:0.09500,
+Cattle_HBB:0.09120)
+:0.01853)
+:0.01700,
+(
+(
+Human_HBB:0.00000,
+Chimpanzee_HBB:0.00000)
+:0.02506,
+Macaque_HBB:0.02936)
+:0.01399,
+Dog_HBB:0.06084);
