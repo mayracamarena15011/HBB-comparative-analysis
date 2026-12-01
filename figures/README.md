@@ -1,2 +1,4 @@
-#figures 
-Figure 1 (MView multiple sequence alignment) and Figure 2 (Neighbor-Joining phylogenetic tree)
+# Figures
+
+- **Figure 1:** Color-coded MView multiple sequence alignment of mammalian HBB orthologs.
+- **Figure 2:** Neighbor-Joining phylogenetic tree of mammalian HBB orthologs.
